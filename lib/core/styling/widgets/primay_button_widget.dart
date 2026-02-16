@@ -16,6 +16,7 @@ class PrimayButtonWidget extends StatelessWidget {
   final Widget? icon;
   final Widget? tralingIcon;
   final bool isLoding;
+
   const PrimayButtonWidget({
     super.key,
     this.buttonText,

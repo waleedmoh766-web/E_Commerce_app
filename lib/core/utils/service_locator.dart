@@ -1,12 +1,12 @@
-import 'package:ecommerce_app/core/auth/cubit/auth_cubit.dart';
-import 'package:ecommerce_app/core/auth/repo/auth_repo.dart';
-import 'package:ecommerce_app/core/networking/dio_helper.dart';
+import 'package:ecommerce_app/business_logic/cubit/auth_cubit.dart';
+import 'package:ecommerce_app/data/repo/auth_repo.dart';
+import 'package:ecommerce_app/data/networking/dio_helper.dart';
 import 'package:ecommerce_app/core/utils/storage_helper.dart';
-import 'package:ecommerce_app/future/auth/cart_screen/cubit/cart_cubit.dart';
-import 'package:ecommerce_app/future/auth/cart_screen/repo/cart_repo.dart';
-import 'package:ecommerce_app/future/auth/home_screen/cubit/categories_cubit.dart';
-import 'package:ecommerce_app/future/auth/home_screen/cubit/products_cubit.dart';
-import 'package:ecommerce_app/future/auth/home_screen/repo/home_repo.dart';
+import 'package:ecommerce_app/business_logic/cubit/cart_cubit.dart';
+import 'package:ecommerce_app/data/repo/cart_repo.dart';
+import 'package:ecommerce_app/business_logic/cubit/categories_cubit.dart';
+import 'package:ecommerce_app/business_logic/cubit/products_cubit.dart';
+import 'package:ecommerce_app/data/repo/home_repo.dart';
 import 'package:get_it/get_it.dart';
 
 GetIt sl = GetIt.instance;

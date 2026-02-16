@@ -30,6 +30,7 @@ class CustomTextField extends StatelessWidget {
       child: TextFormField(
         controller: controller,
         validator: validator,
+
         autofocus: false,
         obscureText: isPassword ?? false,
         cursorColor: AppColors.primaryColor,
@@ -45,7 +46,6 @@ class CustomTextField extends StatelessWidget {
             vertical: 18.h,
           ),
           enabledBorder: OutlineInputBorder(
-            // 0xffE8ECF4
             borderRadius: BorderRadius.circular(10.r),
             borderSide: const BorderSide(color: Color(0xffE8ECF4), width: 1),
           ),

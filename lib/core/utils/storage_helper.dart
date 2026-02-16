@@ -5,6 +5,7 @@ class StorageHelper {
     aOptions: AndroidOptions(encryptedSharedPreferences: true),
   );
 
+  //! save token
   Future saveToken(String token) async {
     await storage.write(key: "token", value: token);
   }
